@@ -1,0 +1,13 @@
+Økt,Starttid,Sluttid,Ute + Innkalling,BB + Lek,BB + Søkshjørne 3,Lupo + Søkshjørne 1,Lupo + Søkshjørne 2
+1,09:00,09:15,arn + emilie + Biskop (Kennel1),silje + ken + luvig,barbie + martin + chilli,erik + fred + jippi,siv + per + dixie
+2,09:15,09:30,silje + ken + luvig,barbie + martin + chilli,erik + fred + jippi,siv + per + dixie,gunnar + sonja + ellinor
+3,09:30,09:45,barbie + martin + chilli,erik + fred + jippi,siv + per + dixie,gunnar + sonja + ellinor,sjelløs + gudløs + Biskop (Kennel1)
+4,09:45,10:00,erik + fred + jippi,siv + per + dixie,gunnar + sonja + ellinor,sjelløs + gudløs + Biskop (Kennel1),arn + emilie + luvig
+5,10:00,10:15,siv + per + dixie,gunnar + sonja + ellinor,sjelløs + gudløs + Biskop (Kennel1),arn + emilie + luvig,silje + ken + chilli
+6,10:15,10:30,gunnar + sonja + ellinor,sjelløs + gudløs + Biskop (Kennel1),arn + emilie + luvig,silje + ken + chilli,barbie + martin + jippi
+7,10:30,10:45,sjelløs + gudløs + Biskop (Kennel1),arn + emilie + luvig,silje + ken + chilli,barbie + martin + jippi,erik + fred + dixie
+8,10:45,11:00,arn + emilie + luvig,silje + ken + chilli,barbie + martin + jippi,erik + fred + dixie,siv + per + ellinor
+9,11:00,11:15,silje + ken + chilli,barbie + martin + jippi,erik + fred + dixie,siv + per + ellinor,gunnar + sonja + Biskop (Kennel1)
+10,11:15,11:30,barbie + martin + jippi,erik + fred + dixie,siv + per + ellinor,gunnar + sonja + Biskop (Kennel1),sjelløs + gudløs + luvig
+11,11:30,11:45,erik + fred + dixie,siv + per + ellinor,gunnar + sonja + Biskop (Kennel1),sjelløs + gudløs + luvig,arn + emilie + chilli
+12,11:45,12:00,siv + per + ellinor,gunnar + sonja + Biskop (Kennel1),sjelløs + gudløs + luvig,arn + emilie + chilli,silje + ken + jippi
